@@ -1,0 +1,75 @@
+/* Blog section styles */
+  .blog {
+    padding-top: 100px ;
+    width: 1100px;
+    height: 1100px;
+    transform: translateY(300px);
+
+  }
+
+  .blog-items {
+    margin-top: 50px;
+  }
+
+  .blog-item {
+    display: inline-block;
+    width: 30%;
+    margin-right: 3%;
+    box-sizing: border-box;
+  }
+
+  .blog-item:hover {
+    box-shadow: 0px 10px 20px rgb(5 54 77 /10%);
+  }
+
+  .blog-item:hover .blog-item_info {
+    background: white;
+  }
+ 
+  .blog-item_image img {
+    width: 100%;
+  }
+
+
+  .blog-item_info {
+    background-color: #F8FAFF;
+    padding: 30px;
+    color: #797979;
+  }
+
+.blog-item_main-info {
+  font-size: 14px;
+  margin-right: 30px;
+  font-weight: lighter;
+}
+
+.blog-item_info i {
+  margin-right: 5px;
+}
+
+.blog-item_title {
+  font-size: 20px;
+  margin-top: 20px;
+  margin-bottom: 15px;
+  color: #05364d;
+  font-weight: 700;
+}
+
+.blog-item_description {
+  line-height: 27px;
+  font-weight: lighter;
+  font-size: 15px;
+}
+
+.blog-item_learn-more {
+  font-size: 13px;
+  font-weight: 500;
+  text-transform: uppercase;
+  color: #05364d;
+  cursor: pointer;
+}
+
+.blog-item_learn-more:hover {
+  color: #ed239f;
+}
+

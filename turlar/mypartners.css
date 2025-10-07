@@ -1,0 +1,80 @@
+/* Portfolio section styles */
+.portfolio {
+  padding: 100px 0;
+   transform: translateY(300px);
+}
+
+
+
+   .portfolio-items {
+    position: relative;
+    margin-top: 50px;
+   }
+
+  .portfolio-item {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+  width: 50%;
+  padding: 25px;
+  box-sizing: border-box;
+}
+
+  .portfolio-item-1 {
+    padding-left: 0;
+  }
+
+.portfolio-item-2 {
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+
+.portfolio-item-3 {
+  position: absolute;
+  top: 311px;
+  right: 0;
+}
+
+  .portfolio-item_image {
+    width: 100%;
+  }
+
+.portfolio-item_overlay {
+  position: absolute;
+  left: 0;
+  top:0;
+  height: 100%;
+  width: 100%;
+  background: rgba(19, 69, 230, 0.9) ;
+  visibility: hidden;
+  z-index: 1;
+}
+ 
+.portfolio-item_info {
+  position: absolute;
+  bottom: 44px;
+  left: 80px;
+  color: white;
+  visibility: hidden;
+  z-index: 1;
+}
+
+  .portfolio-item_info a {
+    color: #FFFFFF;
+    text-decoration: none;
+  }
+
+  .portfolio-item:hover  .portfolio-item_overlay {
+    visibility: visible;
+    top: 50px;
+    left: 40px;
+  }
+
+  .portfolio-item:hover .portfolio-item_info {
+    visibility: visible;
+    bottom: 24px;
+    left: 60px;
+  }
+
+  /* /Portfolio section styles */

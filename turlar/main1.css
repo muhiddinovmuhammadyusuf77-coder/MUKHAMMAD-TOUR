@@ -1,0 +1,643 @@
+/* Main section */
+  .main-banner {
+    background: url('../background.jpg') no-repeat top center ;
+    background-position: center;
+    background-size: cover;
+    min-height: 600px;
+  }
+
+ .main-section {
+   padding: 7.5rem 1.87rem; /* 1)  120px / 16 = 7.5rem 2) 30 / 16 = 1.87rem */
+    }
+
+   .main-section > div {
+      width: 50%;
+      float: left;
+   }
+
+   .main-section_image img{
+      text-align:right;
+      width: 350px;
+      height: auto;
+      display: inline-block;
+     margin-left: 160px; /* o‘ngga suriladi */
+   }
+
+   .main-section_welcome {
+      font-size: 1rem; /* 16 / 16 = 1rem */ 
+      font-weight: 400;
+      margin-bottom: 1.25rem; /* 20 /16 = 1.25rem */
+      letter-spacing: 2px;
+      color: #797979;
+   }
+
+   .main-section_introuduction {
+      margin-top: 1.25rem; /* 20 /16 = 1.25rem */
+      font-size: 3.75rem;  /* 60 / 16 = 3.15rem */
+      font-weight: 500;
+      margin-bottom: 1.25rem; /* 20 /16 = 1.25rem */
+      color: #05364E;
+   }
+
+   .main-section_position {
+      color: #05364E;
+      font-size: 1.5rem; /* 24 / 16 = 1.5rem */
+      font-weight: 300;
+      margin-bottom:1.25rem; /* 20 /16 = 1.25rem */
+   }
+
+   .main-section_social-networks a {
+    color: #8fa1aa;
+    font-size: 1.25rem; /* 20 /16 = 1.25rem */
+    display: inline-block;
+    margin-right: 1rem; /* 16 / 16 = 1rem */ 
+    cursor: pointer;
+   }
+   
+   .main-section_social-networks a:hover{
+      color: #1c44e4;
+
+   }
+
+   .main-section_action {
+      margin-top: 1.80rem; /* 30 / 16 = 1.80rem */
+   }
+
+
+/* Core styles */
+body{
+  margin: 0;
+    font-family: sans-serif;
+}
+
+.container {
+    width: 1140px;
+    margin: 0 auto;
+}
+
+.to-uppercase {
+    text-transform: uppercase;
+}
+
+.clearfix {
+   clear: both;
+}
+
+/*Main header styles */
+
+.main-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: white;
+  box-shadow: 0px 3px 16px 0px rgb(0 0 0/10%);
+  z-index: 10;
+}
+
+ .main-header_brand {
+   display: inline-block;
+   vertical-align: middle;
+ }
+
+ .main-header_brand img { 
+   width: 68px;
+   height: auto;
+ }
+
+ .main-navigation {
+    display: inline-block;
+    vertical-align: middle;
+ }
+
+ .main-navigation_iteam {
+    display: inline-block;
+    padding: 10px;
+ }
+
+ .main-navigation_iteam a {
+    color: #05364d;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 12px;
+    font-weight: 500;
+ }
+
+ .main-navigation_iteam a:hover {
+    color: #efb6df;
+ }
+
+ .main-navigation_iteam.active a {
+    color: #efb6df;
+ }
+ .box {
+    height: 1000px;
+    background-image: url(./background.jpg);
+ }
+
+ /* Main section */
+  .main-banner {
+    background: url('../background.jpg') no-repeat top center ;
+    background-position: center;
+    background-size: cover;
+    min-height: 600px;
+
+    
+  display: flex;
+  justify-content: center; /* gorizontal markaz */
+  align-items: center;     /* vertikal markaz */
+  }
+
+ .main-section {
+   padding: 100px 30px;
+ }
+
+   .main-section > div {
+      width: 50%;
+      float: left;
+   }
+
+   .main-section_image img{
+      text-align:right;
+      width: 350px;
+      height: auto;
+      display: inline-block;
+     margin-left: 160px; /* o‘ngga suriladi */
+   }
+
+   .main-section_welcome {
+      font-size: 16px;
+      font-weight: 400;
+      margin-bottom: 20px;
+      letter-spacing: 2px;
+      color: #797979;
+       line-height: 1.5;
+   }
+
+   .main-section_introuduction {
+      margin: 20px;
+      font-size: 57px;
+      font-weight: 500;
+      margin-bottom: 20px;
+      color: #05364E;
+   }
+
+   .main-section_position {
+      color: #05364E;
+      font-size: 24px;
+      font-weight: 300;
+      margin-bottom: 20px;
+   }
+
+   .main-section_social-networks a {
+    color: #8fa1aa;
+    font-size: 20px;
+    display: inline-block;
+    margin-right: 16px;
+    cursor: pointer;
+   }
+   
+   .main-section_social-networks a:hover{
+      color: #1c44e4;
+
+   }
+
+   .main-section_action {
+      margin-top: 30px;
+   }
+   
+       /* Statistics section*/
+
+.statistics {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 40px;
+  padding-top: 105px;
+  margin-top: 0;
+  flex-wrap: wrap;
+  transform: translateY(15px);
+  margin-right: -25px;
+  margin-left: -25px;
+}
+.statistics_item {
+  display: inline-block;
+  background-color: #F8FAFF;
+  text-align: left;
+  padding: 5px 10px;
+  margin-right: 20px;
+  width: 130px;
+}
+
+.statistics_number {
+  font-size: 22px;
+  margin-bottom: 5px;
+  color: #1c44e4;
+  font-family: sans-serif;
+  text-align: center;
+  background: linear-gradient(90deg, #1345e6 0%, #ed239f 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.statistics_title {
+  font-size: 16px;
+  color: #797979;
+  font-weight: 300;
+}
+/* About me section */
+.about-me {
+  display: flex;
+   justify-content: center;
+   align-items: center;
+   gap: 20px;
+   padding: 100px 0;
+   margin-top: 0;
+    transform: translateY(70px);
+    font-size: 15px;
+}
+
+
+ .about-me_info {
+    text-align: center;
+       font-size: 25px;
+      line-height: 27px;
+      font-weight: 300;
+      color: #5b6d75;
+        line-height: 1.5; /* qatorlar orasini kengaytiradi */
+ }
+
+
+.about-me > div {
+   width: 50%;
+}
+
+.section-subtitle {
+   letter-spacing: 2px;
+   font-weight: 500;
+   margin-bottom: 10px;
+   color: #797979;
+   text-transform: uppercase;
+}
+
+.section-title {
+   margin-top: 5px;
+   font-size: 42px;
+   font-weight: 700;
+   text-transform: capitalize;
+   color: #05364d;
+}
+
+.button{
+   border: none;
+      background: linear-gradient(to right, #1345e6 0%, #ed239f 51%, #1345e6 100%);
+      background-size: 200% auto;
+      color: #FFFFFF;
+      font-weight: 500;
+      font-size: 14px;
+      padding: 20px 40px;
+      cursor: pointer;
+      border-radius: 5px;
+      position: relative;
+      top: 50px;
+}
+
+.button:hover {
+  background-position: right center;
+}
+
+.blur-line {
+   display: inline-block;
+   position: relative;
+   top: -2px;
+   margin-left: 5px;
+   width: 80px;
+   height: 4px;
+   background-color: rgba(237, 35, 159, 0.6);
+   filter: blur(4px);
+   border-radius: 4px;
+}
+
+.about-me_description {
+  font-size: 20px;
+  font-weight: 300;
+  color: #797979;
+  line-height: 27px; 
+}
+
+.about-me_action {
+   margin-top: 40px;
+}
+
+/* Services section styles */
+.section-title {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 50px;
+  line-height: 1.3;
+}
+
+/* Xizmatlar kartalari konteyneri */
+.services {
+  padding-top: 0;      /* yuqoridagi bo‘sh joyni yo‘qotadi */
+  margin-top: -200px;   /* butun bo‘limni tepaga ko‘taradi */
+}
+.services_cards {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+/* Service Section */
+
+  
+   .services {
+    transform: translateY(300px);
+   }
+ 
+
+.service-card {
+  background-color: #f8faff;
+  width: calc(33.333% - 20px);
+  padding: 40px 25px;
+  box-sizing: border-box;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  text-align: center;
+  border-radius: 50px;
+}
+
+.service-card_icon {
+  width: 80px;
+  height: auto;
+  margin-bottom: 20px;
+}
+
+.service-card_title {
+  color: #05364d;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+
+.service-card_description {
+  font-size: 14px;
+  line-height: 24px;
+  color: #797979;
+  margin-bottom: 20px;
+}
+
+.service-card_link {
+  font-size: 13px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #05364d;
+  text-decoration: none;
+  border-bottom: 2px solid transparent;
+  transition: all 0.3s ease;
+}
+
+/* Hover effekti */
+.service-card:hover {
+  background-color: #5f30ff;
+}
+
+.service-card:hover .service-card_title,
+.service-card:hover .service-card_description,
+.service-card:hover .service-card_link {
+  color: #fff;
+}
+
+.service-card:hover .service-card_link {
+  border-bottom: 2px solid #fff;
+}
+
+/* RESPONSIVE QISMI */
+@media (max-width: 992px) {
+  .service-card {
+    width: calc(50% - 15px);
+  }
+}
+
+@media (max-width: 600px) {
+  .service-card {
+    width: 100%;
+  }
+
+  .section-title {
+    font-size: 28px;
+  }
+}
+/*/Service section*/
+ 
+
+/* Our advantages */
+ .clients {
+   padding-top: 100px;
+    transform: translateY(300px);
+ }
+  .client-item_review {
+   line-height: 2; /* qatorlar orasini kengaytiradi */
+  }
+ .clients-item > div {
+   width: 50%;
+   float: left;
+   box-sizing: border-box;
+ }
+  .client-item_name {
+   font-size: 20px;
+   margin-bottom: 4px;
+  }
+   .client-item_position {
+      font-size: 14px;
+      font-weight: 300;
+      color: #5b6d75;
+   }
+
+   .client-item_review {
+      font-size: 25px;
+      line-height: 27px;
+      font-weight: 300;
+      color: #5b6d75;
+        line-height: 1.5; /* qatorlar orasini kengaytiradi */
+
+   }
+
+   .clients-item_image img {
+    width: 500px;   /* kengligi 200px */
+    height: 400px;   /* balandlikni avtomatik qilib beradi (cho‘zilmaydi) */
+    float: right;       /* rasm chapda turadi */
+   margin-right: 65px; /* rasm bilan matn orasidagi masofa */
+   border-radius: 24px;
+}
+
+
+.clients-item_info {
+   padding-top: 50px;
+   padding-left: 50px;
+}
+
+.client-item_rate {
+   color: #ffd805;
+}
+
+/* /Our advantegus
+
+/* Portfolio section styles */
+.portfolio {
+  padding: 100px 0;
+   transform: translateY(300px);
+}
+
+
+
+   .portfolio-items {
+    position: relative;
+    margin-top: 50px;
+   }
+
+  .portfolio-item {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+  width: 50%;
+  padding: 25px;
+  box-sizing: border-box;
+}
+
+  .portfolio-item-1 {
+    padding-left: 0;
+  }
+
+.portfolio-item-2 {
+  position: absolute;
+  top: 0;
+  right: 0;
+}
+
+.portfolio-item-3 {
+  position: absolute;
+  top: 311px;
+  right: 0;
+}
+
+  .portfolio-item_image {
+    width: 100%;
+  }
+
+.portfolio-item_overlay {
+  position: absolute;
+  left: 0;
+  top:0;
+  height: 100%;
+  width: 100%;
+  background: rgba(19, 69, 230, 0.9) ;
+  visibility: hidden;
+  z-index: 1;
+}
+ 
+.portfolio-item_info {
+  position: absolute;
+  bottom: 44px;
+  left: 80px;
+  color: white;
+  visibility: hidden;
+  z-index: 1;
+}
+
+  .portfolio-item_info a {
+    color: #FFFFFF;
+    text-decoration: none;
+  }
+
+  .portfolio-item:hover  .portfolio-item_overlay {
+    visibility: visible;
+    top: 50px;
+    left: 40px;
+  }
+
+  .portfolio-item:hover .portfolio-item_info {
+    visibility: visible;
+    bottom: 24px;
+    left: 60px;
+  }
+
+  /* /Portfolio section styles */
+
+  /* Blog section styles */
+  .blog {
+    padding-top: 100px ;
+    width: 1100px;
+    height: 1100px;
+    transform: translateY(300px);
+  }
+
+  .blog-items {
+    margin-top: 50px;
+  }
+
+  .blog-item {
+    display: inline-block;
+    width: 30%;
+    margin-right: 3%;
+    box-sizing: border-box;
+  }
+
+  .blog-item:hover {
+    box-shadow: 0px 10px 20px rgb(5 54 77 /10%);
+  }
+
+  .blog-item:hover .blog-item_info {
+    background: white;
+  }
+ 
+  .blog-item_image img {
+    width: 100%;
+  }
+
+
+  .blog-item_info {
+    background-color: #F8FAFF;
+    padding: 30px;
+    color: #797979;
+  }
+
+.blog-item_main-info {
+  font-size: 14px;
+  margin-right: 30px;
+  font-weight: lighter;
+}
+
+.blog-item_info i {
+  margin-right: 5px;
+}
+
+.blog-item_title {
+  font-size: 20px;
+  margin-top: 20px;
+  margin-bottom: 15px;
+  color: #05364d;
+  font-weight: 700;
+}
+
+.blog-item_description {
+  line-height: 27px;
+  font-weight: lighter;
+  font-size: 15px;
+}
+
+.blog-item_learn-more {
+  font-size: 13px;
+  font-weight: 500;
+  text-transform: uppercase;
+  color: #05364d;
+  cursor: pointer;
+}
+
+.blog-item_learn-more:hover {
+  color: #ed239f;
+}
+

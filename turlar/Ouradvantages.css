@@ -1,0 +1,56 @@
+
+ /* Our advantages */   
+.clients {
+
+   padding-top: 100px;
+   width: 1100px;
+   height: 1100px;
+   transform: translateY(-999);
+    
+ }
+  .client-item_review {
+   line-height: 2; /* qatorlar orasini kengaytiradi */
+  }
+ .clients-item > div {
+   width: 50%;
+   float: left;
+   box-sizing: border-box;
+ }
+  .client-item_name {
+   font-size: 20px;
+   margin-bottom: 4px;
+  }
+   .client-item_position {
+      font-size: 14px;
+      font-weight: 300;
+      color: #5b6d75;
+   }
+
+   .client-item_review {
+      font-size: 25px;
+      line-height: 27px;
+      font-weight: 300;
+      color: #5b6d75;
+        line-height: 1.5; /* qatorlar orasini kengaytiradi */
+
+   }
+
+   .clients-item_image img {
+    width: 500px;   /* kengligi 200px */
+    height: 400px;   /* balandlikni avtomatik qilib beradi (cho‘zilmaydi) */
+    float: right;       /* rasm chapda turadi */
+   margin-right: 65px; /* rasm bilan matn orasidagi masofa */
+   border-radius: 24px;
+}
+
+
+.clients-item_info {
+   padding-top: 50px;
+   padding-left: 50px;
+}
+
+.client-item_rate {
+   color: #ffd805;
+}
+
+  /* /Our advantages */   
